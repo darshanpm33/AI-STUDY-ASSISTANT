@@ -21,8 +21,12 @@ app.use(
   cors({
     origin: (origin, callback) => {
       if (!origin) return callback(null, true);
-      const allowedOrigins = env.clientUrl.split(',').map((u) => u.trim());
-      if (allowedOrigins.includes(origin) || env.nodeEnv === 'development') {
+      const normalizedOrigin = origin.replace(/\/$/, '');
+      const allowedOrigins = env.clientUrl
+        .split(',')
+        .map((u) => u.trim().replace(/\/$/, ''))
+        .filter(Boolean);
+      if (allowedOrigins.includes(normalizedOrigin) || env.nodeEnv === 'development') {
         return callback(null, true);
       }
       return callback(new Error('Not allowed by CORS'));

@@ -4,9 +4,11 @@ const path = require('path');
 dotenv.config({ path: path.resolve(process.cwd(), '.env') });
 
 const env = {
-  port: parseInt(process.env.PORT, 10) || 5000,
+  port: parseInt(process.env.PORT, 10) || 5005,
   nodeEnv: process.env.NODE_ENV || 'development',
-  clientUrl: process.env.CLIENT_URL || 'http://localhost:5173',
+  clientUrl:
+    process.env.CLIENT_URL ||
+    'https://ai-study-assistant-mu-mauve.vercel.app,http://localhost:5175',
   mongodbUri: process.env.MONGODB_URI || '',
   jwtSecret: process.env.JWT_SECRET || (process.env.NODE_ENV === 'test' ? 'test-jwt-secret-key-min-32-characters-long' : ''),
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',
