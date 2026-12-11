@@ -1,0 +1,16 @@
+Normalization & Functional Dependencies:
+- 1NF: Atomic values only; no repeating groups.
+- 2NF: In 1NF with no partial dependencies on a composite candidate key.
+- 3NF: In 2NF with no transitive dependencies (every non-trivial X -> Y has X as superkey or Y as prime attribute).
+- BCNF: For every non-trivial X -> Y, X must be a superkey.
+
+ACID Transactions:
+- Atomicity: All-or-nothing execution via undo/redo logs.
+- Consistency: Preserves database integrity constraints.
+- Isolation: Concurrent execution safety via Two-Phase Locking (2PL) or MVCC.
+- Durability: Committed changes survive crashes.
+
+B+ Tree Indexing:
+- Internal nodes store routing keys and child pointers for high fan-out.
+- All data pointers reside in linked leaf nodes for fast range queries.
+- Clustered Index defines physical row order (one per table); Non-Clustered Index is a separate sorted lookup structure.

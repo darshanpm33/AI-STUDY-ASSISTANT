@@ -1,0 +1,18 @@
+CPU Scheduling determines which process in the ready queue gets allocated to the CPU.
+1. First-Come, First-Served (FCFS): Non-preemptive scheduling where processes execute in order of arrival. Suffers from the Convoy Effect.
+2. Shortest Job First (SJF): Minimizes average waiting time, but can cause starvation for long processes.
+3. Round Robin (RR): Preemptive time-sharing scheduling using a fixed time quantum q.
+4. Priority Scheduling: Solves starvation using Aging.
+
+Deadlocks & Coffman Conditions:
+1. Mutual Exclusion
+2. Hold and Wait
+3. No Preemption
+4. Circular Wait
+Banker's Algorithm avoids deadlocks by checking if a resource request keeps the system in a safe state.
+
+Virtual Memory & Paging:
+- Paging divides RAM into frames and logical memory into pages, eliminating external fragmentation.
+- TLB (Translation Lookaside Buffer) caches recent page table translations.
+- Page Replacement: FIFO (suffers from Belady's Anomaly), Optimal, and LRU (stack algorithm, no Belady's Anomaly).
+- Thrashing occurs when excessive paging drops CPU utilization; prevented by the Working Set Model.
