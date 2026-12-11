@@ -261,3 +261,5 @@ npm run build
 ## 17. Author & GitHub Repository
 - **Author:** Darshan PM
 - **GitHub Repository:** https://github.com/darshanpm33/AI-STUDY-ASSISTANT
+- **Live Frontend (Vercel):** https://ai-study-assistant-mu-mauve.vercel.app
+- **Live Backend (Render):** https://darsh-gpt-backend.onrender.com/api/health
